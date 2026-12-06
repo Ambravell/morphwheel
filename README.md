@@ -35,8 +35,8 @@ files into PDFs through your own Microsoft Office.
   your user account only, into `%LOCALAPPDATA%\Programs\Morphwheel`, and needs no administrator
   rights (it refuses to run as administrator). The optional *Start with Windows* box is off by default.
   `SHA256SUMS.txt`, next to the installer, lets you verify the download.
-- **winget**, once the first stable release is published and accepted into the community
-  repository:
+- **winget:** not available yet. The listing is waiting for review in the community repository.
+  Once it is accepted:
 
   ```powershell
   winget install MorphWheel.Morphwheel
